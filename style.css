@@ -1,0 +1,330 @@
+:root {
+    --bg: #000;
+    --card-bg: #231010;
+    --card-hover: #3a1616;
+    --text: #fff;
+    --subtext: #ffb3b3;
+    --divider: #5c2222;
+    --intro-bg: #231010;
+    --intro-text: #fff;
+    --color1: #e74c3c;
+    --color2: #3498db;
+    --color3: #27ae60;
+    --color4: #f1c40f;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--bg);
+    margin: 0;
+    padding: 0;
+    color: var(--text);
+    transition: background 0.3s, color 0.3s;
+}
+.container {
+    max-width: 400px;
+    margin: 40px auto 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+.card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    padding: 18px 0;
+    text-align: center;
+    font-size: 1.2rem;
+    color: var(--text);
+    transition: box-shadow 0.2s, background 0.3s, color 0.3s;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+.card.card1 { border-color: var(--color1); }
+.card.card2 { border-color: var(--color2); }
+.card.card3 { border-color: var(--color3); }
+.card.card4 { border-color: var(--color4); }
+.card.card1:hover { background: var(--color1); color: #fff; }
+.card.card2:hover { background: var(--color2); color: #fff; }
+.card.card3:hover { background: var(--color3); color: #fff; }
+.card.card4:hover { background: var(--color4); color: #fff; }
+.emoji {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 8px;
+    filter: drop-shadow(0 0 2px #000);
+}
+.divider {
+    margin: 38px auto 0 auto;
+    width: 90%;
+    height: 2px;
+    background: var(--divider);
+    border: none;
+}
+.intro {
+    max-width: 600px;
+    margin: 28px auto 0 auto;
+    background: var(--intro-bg);
+    border-radius: 10px;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+    padding: 18px 22px;
+    font-size: 1.1rem;
+    color: var(--intro-text);
+    text-align: center;
+}
+.founder-card {
+    background: var(--card-bg);
+    border-radius: 18px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 48px 22px 38px 22px;
+    gap: 22px;
+    width: 100%;
+    color: var(--text);
+}
+.founder-card .founder-name {
+    font-size:1.5rem; font-weight:bold; color:var(--text);
+}
+.founder-card .founder-title {
+    font-size:1rem; color:var(--subtext); margin-right:8px;
+}
+.founder-card .founder-rank {
+    margin-top:10px; font-size:1.2rem; color:var(--subtext);
+}
+.whatsapp-btn {
+    margin-top:18px;
+    display:inline-block;
+    background:#25d366;
+    color:#fff;
+    font-size:1.1rem;
+    padding:10px 28px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    transition: background 0.2s;
+}
+.whatsapp-btn:hover {
+    background:#1da851;
+}
+.header {
+    text-align: center;
+    margin-top: 32px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--color4);
+    letter-spacing: 1px;
+}
+.unions-box, .store-box, .rules-box, .categories-box {
+    max-width: 600px;
+    margin: 32px auto;
+    background: var(--card-bg);
+    border-radius: 14px;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.13);
+    padding: 28px 24px;
+    color: var(--text);
+    font-size: 1.15rem;
+    text-align: center;
+}
+.union-list, .store-list, .rules-list, .categories-list {
+    margin: 0;
+    padding: 0 18px;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.union-list li:before { content: "🏛️"; position: absolute; right: -28px; font-size: 1.2rem; }
+.store-list li:before { content: "🛒"; position: absolute; right: -28px; font-size: 1.2rem; }
+.rules-list li:before { content: "📜"; position: absolute; right: -28px; font-size: 1.2rem; }
+.categories-list li:before { content: "📂"; position: absolute; right: -28px; font-size: 1.2rem; }
+.union-list li, .store-list li, .rules-list li, .categories-list li {
+    margin-bottom: 28px;
+    padding-right: 0;
+    position: relative;
+    font-size: 1.7rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    justify-content: center;
+}
+.union-btn-emoji {
+    font-size: 3.2rem;
+    background: #f1c40f;
+    color: #231010;
+    border: none;
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.13);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s, color 0.2s;
+}
+.union-btn-emoji:hover {
+    background: #e74c3c;
+    color: #fff;
+}
+.union-name {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: var(--color4);
+    margin-left: 18px;
+}
+.price { color:#f1c40f; font-weight:bold; }
+.desc { color:#bbb; font-size:0.98rem; }
+.note { margin-top:18px; color:#ffb3b3; font-size:1.05rem; text-align:center; }
+.back-btn {
+    display: block;
+    margin: 18px auto 0 auto;
+    background: var(--color4);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 28px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    transition: background 0.2s;
+    text-align: center;
+    width: fit-content;
+}
+.back-btn:hover {
+    background: #d4b20f;
+}
+.theme-toggle {
+    position: fixed;
+    top: 18px;
+    left: 18px;
+    z-index: 999;
+    background: var(--card-bg);
+    color: var(--text);
+    border: none;
+    border-radius: 50px;
+    padding: 10px 18px;
+    font-size: 1.1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.13);
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+}
+.theme-toggle:focus {
+    outline: none;
+}
+.ranks-modal-content {
+    background: var(--card-bg);
+    color: var(--text);
+    max-width: 420px;
+    margin: 60px auto;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.18);
+    padding: 32px 24px;
+    text-align: center;
+    position: relative;
+}
+.close-btn {
+    position:absolute; left:18px; top:18px; background:#e74c3c; color:#fff; border:none; border-radius:8px; padding:6px 18px; font-size:1rem; cursor:pointer;
+}
+.change-rank-btn {
+    margin-right:10px; background:#f1c40f; color:#231010; border:none; border-radius:6px; padding:3px 14px; font-size:0.95rem; cursor:pointer;
+}
+.rank-owner {
+    font-weight:bold; color:#ffb3b3;
+}
+.founder-footer {
+    margin: 80px auto 0 auto;
+    background: var(--card-bg);
+    border-radius: 18px 18px 0 0;
+    box-shadow: 0 -2px 12px rgba(0,0,0,0.18);
+    width: 100%;
+    max-width: 420px;
+    padding: 38px 24px 28px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.founder-footer .founder-img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 14px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+    border: 3px solid var(--color4);
+}
+.founder-footer .founder-name {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--text);
+    margin-bottom: 12px;
+}
+.founder-footer .whatsapp-btn {
+    margin-top: 10px;
+    background: #25d366;
+    color: #fff;
+    font-size: 1.1rem;
+    padding: 10px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    transition: background 0.2s;
+    display: inline-block;
+}
+.founder-footer .whatsapp-btn:hover {
+    background: #1da851;
+}
+.site-copyright {
+    text-align: center;
+    margin: 32px auto 18px auto;
+    color: #ffb3b3;
+    font-size: 1.05rem;
+    background: none;
+}
+.site-copyright a {
+    color: #f1c40f;
+    text-decoration: underline;
+    font-weight: bold;
+}
+@media (max-width: 700px) {
+    .container, .unions-box, .store-box, .rules-box, .categories-box {
+        max-width: 98vw;
+        padding: 16px 6vw;
+        font-size: 1rem;
+    }
+    .header {
+        font-size: 1.3rem;
+    }
+    .categories-list li, .union-list li, .store-list li, .rules-list li {
+        font-size: 1rem;
+    }
+    .founder-footer {
+        max-width: 98vw;
+        padding: 18px 2vw 18px 2vw;
+        margin-top: 40px;
+    }
+    .founder-footer .founder-img {
+        width: 60px;
+        height: 60px;
+    }
+}
+@media (max-width: 480px) {
+    .container, .unions-box, .store-box, .rules-box, .categories-box {
+        padding: 10px 2vw;
+    }
+    .header {
+        font-size: 1.1rem;
+    }
+    .categories-list li, .union-list li, .store-list li, .rules-list li {
+        font-size: 0.95rem;
+    }
+    .back-btn {
+        font-size: 0.95rem;
+        padding: 8px 10px;
+    }
+}

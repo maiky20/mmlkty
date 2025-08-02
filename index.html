@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>موقع المملكة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()">☀️ الوضع النهاري</button>
+    <h1 style="text-align:center; margin-top:30px;">نقابة المملكة</h1>
+    <div class="container" id="main-menu">
+        <div class="card card1" onclick="showSection('unions')">
+            <span class="emoji">🏛️</span>
+            النقابات
+        </div>
+        <div class="card card2" onclick="showSection('store')">
+            <span class="emoji">🛒</span>
+            المتجر
+        </div>
+        <div class="card card3" onclick="showSection('rules')">
+            <span class="emoji">📜</span>
+            القوانين
+        </div>
+        <div class="card card4" onclick="showSection('categories')">
+            <span class="emoji">📂</span>
+            التصنيفات
+        </div>
+        <div class="card card2" onclick="showRanks()" style="cursor:pointer;">
+            <span class="emoji">🏅</span>
+            الرتب
+        </div>
+    </div>
+    <hr class="divider">
+    <div class="intro" id="home-intro">
+        <h2 style="margin:0; text-align:center;">مملكة طوكيو</h2>
+        <div style="margin-top:12px;">
+            هي مجتمع افتراضي يهدف إلى تعزيز التعاون والتواصل بين الأعضاء من خلال النقابات والتصنيفات المختلفة، وتوفير متجر خاص وخدمات متنوعة. تسعى المملكة إلى بناء بيئة آمنة وملهمة للجميع على واتساب، حيث تُحترم القوانين وتُشجع المبادرات الإبداعية.
+        </div>
+    </div>
+    <hr class="divider">
+    <!-- النقابات -->
+    <section id="unions-section" class="page-section" style="display:none;">
+        <div class="header">نقابات المملكة</div>
+        <hr class="divider">
+        <div class="unions-box">
+            <ul class="union-list">
+                <li>
+                    <span class="union-name">tokyo family</span>
+                    <button onclick="askCode()" class="union-btn-emoji">🏛️</button>
+                </li>
+            </ul>
+            <a href="#" class="back-btn" onclick="showSection('home')">العودة للصفحة الرئيسية</a>
+        </div>
+    </section>
+    <!-- المتجر -->
+    <section id="store-section" class="page-section" style="display:none;">
+        <div class="header">متجر المملكة</div>
+        <hr class="divider">
+        <div class="store-box">
+            <ul class="store-list">
+                <li>
+                    شراء لقب مميز
+                    <span class="price">- 5 نقاط متجر</span>
+                    <br>
+                    <span class="desc">يمكنك اختيار لقب خاص يظهر بجانب اسمك في المملكة.</span>
+                </li>
+                <li>
+                    شراء نقاط إضافية
+                    <span class="price">- 1 نقطة متجر لكل 1000 نقطة عادية</span>
+                    <br>
+                    <span class="desc">زيادة رصيد نقاطك لاستخدامها في المتجر أو النقابة.</span>
+                </li>
+                <li>
+                    شراء صلاحيات خاصة
+                    <span class="price">- 10 نقاط متجر</span>
+                    <br>
+                    <span class="desc">الحصول على ميزات إضافية مثل إدارة أو إشراف أو صلاحيات خاصة.</span>
+                </li>
+                <li>
+                    شراء بطاقة تغيير لقب
+                    <span class="price">- 3 نقاط متجر</span>
+                    <br>
+                    <span class="desc">تغيير لقبك الحالي إلى لقب جديد تختاره بنفسك.</span>
+                </li>
+                <li>
+                    شراء خدمات تصميم
+                    <span class="price">- حسب الخدمة</span>
+                    <br>
+                    <span class="desc">تصميم صور أو شعارات أو بطاقات خاصة حسب طلبك.</span>
+                </li>
+                <li>
+                    بطاقة ساحر إمبراطوري
+                    <span class="price">- 15 نقاط متجر</span>
+                    <br>
+                    <span class="desc">رتبة خاصة مستوحاة من عالم الأنمي تمنحك مكانة مميزة في المملكة.</span>
+                </li>
+                <li>
+                    بطاقة ساحر ملكي
+                    <span class="price">- 12 نقاط متجر</span>
+                    <br>
+                    <span class="desc">رتبة أنمي تمنحك امتيازات خاصة وظهور فريد بين الأعضاء.</span>
+                </li>
+            </ul>
+            <div class="note">
+                <strong>ملاحظة:</strong> كل ألف نقطة عادية تساوي نقطة واحدة بالمتجر.
+            </div>
+            <a href="#" class="back-btn" onclick="showSection('home')">العودة للصفحة الرئيسية</a>
+        </div>
+    </section>
+    <!-- القوانين -->
+    <section id="rules-section" class="page-section" style="display:none;">
+        <div class="header">قوانين المملكة</div>
+        <hr class="divider">
+        <div class="rules-box">
+            <ul class="rules-list">
+                <li>ممنوع تزييف النقاط.</li>
+                <li>ممنوع حجز لقب أكثر من أسبوع.</li>
+                <li>ممنوع دخول نقابتين دون إذن.</li>
+                <li>ممنوع انتحال شخصية إداري.</li>
+                <li>ممنوع نشر رابط استقبال بدون طلب من النقابة.</li>
+                <li>ممنوع نشر كود إضافة عضو.</li>
+            </ul>
+            <a href="#" class="back-btn" onclick="showSection('home')">العودة للصفحة الرئيسية</a>
+        </div>
+    </section>
+    <!-- التصنيفات -->
+    <section id="categories-section" class="page-section" style="display:none;">
+        <div class="header">تصنيفات المملكة</div>
+        <hr class="divider">
+        <div class="categories-box">
+            <ul class="categories-list">
+                <li>🧙‍♂️ ساحر إمبراطوري
+                    <span class="rank-owner"></span>
+                    <button onclick="changeRank(this)" class="change-rank-btn">تغيير صاحب الرتبة</button>
+                </li>
+                <li>🧙 ساحر ملكي
+                    <span class="rank-owner"></span>
+                    <button onclick="changeRank(this)" class="change-rank-btn">تغيير صاحب الرتبة</button>
+                </li>
+                <li>🛡️ قائد الحرس
+                    <span class="rank-owner"></span>
+                    <button onclick="changeRank(this)" class="change-rank-btn">تغيير صاحب الرتبة</button>
+                </li>
+                <li>⚔️ فارس أسطوري
+                    <span class="rank-owner"></span>
+                    <button onclick="changeRank(this)" class="change-rank-btn">تغيير صاحب الرتبة</button>
+                </li>
+                <li>🦸‍♂️ بطل المملكة
+                    <span class="rank-owner"></span>
+                    <button onclick="changeRank(this)" class="change-rank-btn">تغيير صاحب الرتبة</button>
+                </li>
+                <li>🦅 قائد النقابة
+                    <span class="rank-owner"></span>
+                    <button onclick="changeRank(this)" class="change-rank-btn">تغيير صاحب الرتبة</button>
+                </li>
+                <li>🦉 حكيم المملكة
+                    <span class="rank-owner"></span>
+                    <button onclick="changeRank(this)" class="change-rank-btn">تغيير صاحب الرتبة</button>
+                </li>
+                <li>🦾 محارب النخبة
+                    <span class="rank-owner"></span>
+                    <button onclick="changeRank(this)" class="change-rank-btn">تغيير صاحب الرتبة</button>
+                </li>
+                <li>🧞‍♂️ مستدعي الأرواح
+                    <span class="rank-owner"></span>
+                    <button onclick="changeRank(this)" class="change-rank-btn">تغيير صاحب الرتبة</button>
+                </li>
+                <li>🧚‍♂️ ساحر الظلال
+                    <span class="rank-owner"></span>
+                    <button onclick="changeRank(this)" class="change-rank-btn">تغيير صاحب الرتبة</button>
+                </li>
+                <li>🦄 فارس التنين
+                    <span class="rank-owner"></span>
+                    <button onclick="changeRank(this)" class="change-rank-btn">تغيير صاحب الرتبة</button>
+                </li>
+                <li>🧛‍♂️ سيد الليل
+                    <span class="rank-owner"></span>
+                    <button onclick="changeRank(this)" class="change-rank-btn">تغيير صاحب الرتبة</button>
+                </li>
+                <li>🧜‍♂️ حارس البحار
+                    <span class="rank-owner"></span>
+                    <button onclick="changeRank(this)" class="change-rank-btn">تغيير صاحب الرتبة</button>
+                </li>
+                <li>🦸‍♀️ بطلة المملكة
+                    <span class="rank-owner"></span>
+                    <button onclick="changeRank(this)" class="change-rank-btn">تغيير صاحب الرتبة</button>
+                </li>
+                <li>🧙‍♀️ ساحرة ملكية
+                    <span class="rank-owner"></span>
+                    <button onclick="changeRank(this)" class="change-rank-btn">تغيير صاحب الرتبة</button>
+                </li>
+                <li>🦸 قائد الأبطال
+                    <span class="rank-owner"></span>
+                    <button onclick="changeRank(this)" class="change-rank-btn">تغيير صاحب الرتبة</button>
+                </li>
+                <li>🦸‍♂️ بطل الظلال
+                    <span class="rank-owner"></span>
+                    <button onclick="changeRank(this)" class="change-rank-btn">تغيير صاحب الرتبة</button>
+                </li>
+                <li>🧙‍♂️ حكيم النقابة
+                    <span class="rank-owner"></span>
+                    <button onclick="changeRank(this)" class="change-rank-btn">تغيير صاحب الرتبة</button>
+                </li>
+                <li>🦅 قائد الفرسان
+                    <span class="rank-owner"></span>
+                    <button onclick="changeRank(this)" class="change-rank-btn">تغيير صاحب الرتبة</button>
+                </li>
+            </ul>
+            <a href="#" class="back-btn" onclick="showSection('home')">العودة للصفحة الرئيسية</a>
+        </div>
+    </section>
+    <!-- الرتب -->
+    <div id="ranksModal" style="display:none; position:fixed; top:0; right:0; left:0; bottom:0; background:rgba(0,0,0,0.7); z-index:9999;">
+        <div class="ranks-modal-content">
+            <button onclick="document.getElementById('ranksModal').style.display='none'" class="close-btn">إغلاق</button>
+            <h2 style="margin-bottom:18px; color:#f1c40f;">قائمة الرتب</h2>
+            <ul style="list-style:none; padding:0; text-align:right; font-size:1.08rem;">
+                <li>👑 ملك التفاعل</li>
+                <li>🎉 ملك الفعاليات</li>
+                <li>📢 ملك النشر</li>
+                <li>📝 ملك الكتابة</li>
+                <li>🎨 ملك التصميم</li>
+                <li>🧑‍💻 ملك البرمجة</li>
+                <li>🎮 ملك الألعاب</li>
+                <li>🗣️ ملك النقاش</li>
+                <li>🤝 ملك التعاون</li>
+                <li>🏆 ملك الإنجازات</li>
+                <li>🕵️‍♂️ ملك الأسرار</li>
+                <li>💡 ملك الأفكار</li>
+                <li>📚 ملك الثقافة</li>
+                <li>🎬 ملك الفيديو</li>
+                <li>🎵 ملك الصوتيات</li>
+                <li>🛡️ ملك الحماية</li>
+                <li>🧭 ملك التنظيم</li>
+                <li>🕰️ ملك الحضور</li>
+                <li>🧑‍🏫 ملك التعليم</li>
+                <li>🧑‍🎤 ملك الإبداع</li>
+            </ul>
+        </div>
+    </div>
+    <script>
+        function showRanks() {
+            document.getElementById('ranksModal').style.display = 'block';
+        }
+    </script>
+    <!-- إذا كنت تستخدم قسم المؤسس في showSection أضف هذا العنصر -->
+    <div id="founder-section" style="display:none;"></div>
+    <!-- فاصل قبل مربع المؤسس -->
+    <hr class="divider" style="margin-top:60px;">
+    <!-- مربع المؤسس في الأسفل -->
+    <div class="founder-footer">
+        <img src="mikey.png" alt="صورة المؤسس" class="founder-img">
+        <div class="founder-name">المؤسس : mikey</div>
+        <a class="whatsapp-btn" href="https://wa.me/972597125658" target="_blank">اضغط للتواصل</a>
+    </div>
+    <!-- حقوق الموقع -->
+    <div class="site-copyright">
+        mikey 2025 &copy; جميع الحقوق محفوظة<br>
+        للتواصل وطلب موقع: <a href="mailto:maikyads1@gmail.com">maikyads1@gmail.com</a>
+        أو على الرقم <a href="https://wa.me/972512997441" target="_blank">+972512997441</a>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
+</html>
